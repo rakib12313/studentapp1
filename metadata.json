@@ -1,0 +1,5 @@
+{
+  "name": "Student LMS Portal",
+  "description": "A comprehensive student learning management system featuring secure exam taking with anti-cheat mechanisms, resource library, performance analytics, and profile gamification.",
+  "requestFramePermissions": []
+}
